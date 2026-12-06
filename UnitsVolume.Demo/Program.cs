@@ -4,6 +4,9 @@ using MarcusMedina.Units.Volume.British;
 using MarcusMedina.Units.Volume.SwedishOld;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.WriteLine("MarcusMedina.Units.Volume: strongly typed volume unit conversion for .NET.");
+Console.WriteLine("This demo shows conversion across metric, US customary, British imperial and historical Swedish units.");
+Console.WriteLine();
 Divider("Units.Volume Demo – Volume conversion, made fluent");
 
 Divider("Metric");
